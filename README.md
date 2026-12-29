@@ -1,6 +1,6 @@
 # Política de privacidad de Galy
 
-Desarrollador: Menjy Tecnology. Contacto: (añade tu correo)
+Desarrollador: Menjy Tecnology. Contacto: menjytecnology@gmail.com
 
 Tu privacidad en Galy — Menjy Tecnology
 
